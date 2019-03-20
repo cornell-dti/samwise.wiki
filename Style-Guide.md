@@ -29,7 +29,7 @@ IDE Integration:
 ## ESLint
 
 Always follow the [airbnb JavaScript style guide](https://github.com/airbnb/javascript). We already
-have the [ESLint](https://eslint.org) [config](tree/master/frontend/.eslintrc) setup in the repo.
+have the [ESLint](https://eslint.org) [config](../tree/master/frontend/.eslintrc) setup in the repo.
 
 ESLint IDE Integration:
 
@@ -79,7 +79,7 @@ components and pass the TypeScript static type checker `tsc`. This will be enfor
 when it builds your commits.
 
 TypeScript should be automatically installed in `node_modules/` when you are installing frontend
-dependencies. The config of TypeScript is listed [here](tree/master/frontend/tsconfig.json).
+dependencies. The config of TypeScript is listed [here](../tree/master/frontend/tsconfig.json).
 
 To run TypeScript locally to type-check your code, you can run `yarn tsc`. 
 TypeScript can provide reliable type-based auto-completion service for your IDEs, so you should 
