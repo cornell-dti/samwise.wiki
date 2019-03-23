@@ -1,0 +1,7 @@
+- [Home](./Home)
+- [Design Document](./Design-Document)
+  - [Overall Architecture](./Overall-Architecture)
+  - [Frontend Architecture](./Frontend-Architecture)
+  - [Functions Architecture](./Functions-Architecture)
+  - [Admin Architecture](./Admin-Architecture)
+- [Style Guide](./Style-Guide)
