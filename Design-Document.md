@@ -13,7 +13,7 @@
 Some overview documents are listed below. For more implementation detail, please refer to those
 in-code comments.
 
-- [Overall Architecture](./Overall-Architecture.md)
-- [Frontend Architecture](./Frontend-Architecture.md)
-- [Functions Architecture](./Functions-Architecture.md)
-- [Admin Architecture](./Admin-Architecture.md)
+- [Overall Architecture](./Overall-Architecture)
+- [Frontend Architecture](./Frontend-Architecture)
+- [Functions Architecture](./Functions-Architecture)
+- [Admin Architecture](./Admin-Architecture)

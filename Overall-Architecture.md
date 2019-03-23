@@ -11,8 +11,8 @@ security on the Firebase-managed server side via
 In the current version of Samwise, we use [Firebase Auth](https://firebase.google.com/docs/auth/) to
 authenticate users and [Firestore](https://firebase.google.com/docs/firestore) to store user
 information. Data integrity and security are enforced by the firebase security rule
-[here](../firestore.rules). We adopted Firebase to satisfy our need for an efficient and correct
-realtime data syncing system.
+[here](../tree/master/firestore.rules). We adopted Firebase to satisfy our need for an efficient
+and correct realtime data syncing system.
 
 We also use [Firebase functions](https://firebase.google.com/docs/functions/) to perform
 non-critical analytics tasks.
