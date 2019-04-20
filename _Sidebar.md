@@ -4,4 +4,5 @@
   - [Frontend Architecture](./Frontend-Architecture)
   - [Functions Architecture](./Functions-Architecture)
   - [Admin Architecture](./Admin-Architecture)
+  - [Repeated Task Specification](./Repeated-Task-Specification)
 - [Style Guide](./Style-Guide)
