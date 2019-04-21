@@ -44,6 +44,7 @@ type RepeatingPattern =
   | { readonly type: 'WEEKLY'; readonly bitSet: number /* 7-bit */ }
   | { readonly type: 'BIWEEKLY'; readonly bitSet: number /* 14-bit */ }
   | { readonly type: 'MONTHLY'; readonly bitSet: number /* 31-bit */ };
+    // Consider scrapping monthly for MVP
 
 type ForkedTaskMetaData = {
   readonly forkId: string | null; // null means one of the repetition is deleted
