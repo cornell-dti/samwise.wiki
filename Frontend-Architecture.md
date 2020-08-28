@@ -45,7 +45,7 @@ Brief explanations:
 - Our Redux store has a fairly simple [reducer](../tree/master/frontend/src/store/reducers.ts)
   thanks to the reactive model. It mostly just transforms the data and apply the diff given by
   Firestore listners. You can see the types of diff objects
-  [here](../tree/master/frontend/src/store/action-types.ts).
+  [here](../tree/master/common/src/types/action-types.ts).
 - Firestore does have some small latency, but that is negligible in most situations. Therefore,
   most of the time, the Redux store/Firestore represents the single source of truth. However, in
   cases where the user interactivity is high (Task Editor typing) and the latency is intolerable,
@@ -54,8 +54,8 @@ Brief explanations:
 ## Firestore & Redux Store
 
 You can see the type definition of Firestore
-[here](../tree/master/frontend/src/firebase/firestore-types.ts) and type definition of redux
-store [here](../tree/master/frontend/src/store/store-types.ts).
+[here](../tree/master/common/src/types/firestore-types.ts) and type definition of redux
+store [here](../tree/master/common/src/types/store-types.ts).
 
 We have our Firestore and Redux Store to have almost the same shape. In this way, we can speed up
 our development process by making as less data conversion as possible. We only have some slight
