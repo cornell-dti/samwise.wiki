@@ -37,7 +37,7 @@ Brief explanations:
   login prompt screen will be shown.
 - [Firestore Listeners](../tree/master/frontend/src/firebase/listeners.ts) is a single subscriber
   function that sets up the connection between Firestore and redux store. It ensures the eventual
-  consistency of state between these two storage systems by emmitting diff object to the Redux
+  consistency of state between these two storage systems by emitting diff object to the Redux
   store.
 - [Firestore Actions](../tree/master/frontend/src/firebase/actions.ts) is a collection of functions that
   imperatively tells the Firestore how to efficiently perform some database operations to update the
