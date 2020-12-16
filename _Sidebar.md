@@ -3,4 +3,5 @@
   - [Overall Architecture](./Overall-Architecture)
   - [Frontend Architecture](./Frontend-Architecture)
   - [Repeated Task Specification](./Repeated-Task-Specification)
+  - [Group View Documentation](./Group-View-Documentation)
 - [Style Guide](./Style-Guide)
